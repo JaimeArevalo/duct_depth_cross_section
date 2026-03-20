@@ -1,0 +1,45 @@
+2025-10-16 12:23:34,994 | INFO | 🔍 Searching for JSON files in: D:\PROGRAMACION\ELVA\depth_estimation_project2\original_dataset_labeling
+2025-10-16 12:23:43,266 | INFO | ✅ Results saved to: D:\PROGRAMACION\ELVA\depth_estimation_project2\Report\occupancy_results.csv
+2025-10-16 12:23:44,051 | ERROR | 💥 Error while generating boxplot: Can't find a usable init.tcl in the following directories: 
+    C:/Users/MoZ/AppData/Local/Programs/Python/Python313/lib/tcl8.6 C:/Users/MoZ/AppData/Local/Programs/Python/lib/tcl8.6 C:/Users/MoZ/AppData/Local/Programs/lib/tcl8.6 C:/Users/MoZ/AppData/Local/Programs/Python/library C:/Users/MoZ/AppData/Local/Programs/library C:/Users/MoZ/AppData/Local/Programs/tcl8.6.14/library C:/Users/MoZ/AppData/Local/tcl8.6.14/library
+
+
+
+This probably means that Tcl wasn't installed properly.
+Traceback (most recent call last):
+  File "D:\PROGRAMACION\ELVA\depth_estimation_project2\src\main.py", line 62, in main
+    generate_boxplot(results, REPORT_DIR)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "D:\PROGRAMACION\ELVA\depth_estimation_project2\src\visualization.py", line 92, in generate_boxplot
+    plt.figure(figsize=(8, 6))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "D:\PROGRAMACION\ELVA\depth_estimation_project2\.venv\Lib\site-packages\matplotlib\pyplot.py", line 1041, in figure
+    manager = new_figure_manager(
+        num, figsize=figsize, dpi=dpi,
+        facecolor=facecolor, edgecolor=edgecolor, frameon=frameon,
+        FigureClass=FigureClass, **kwargs)
+  File "D:\PROGRAMACION\ELVA\depth_estimation_project2\.venv\Lib\site-packages\matplotlib\pyplot.py", line 551, in new_figure_manager
+    return _get_backend_mod().new_figure_manager(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\PROGRAMACION\ELVA\depth_estimation_project2\.venv\Lib\site-packages\matplotlib\backend_bases.py", line 3504, in new_figure_manager
+    return cls.new_figure_manager_given_figure(num, fig)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "D:\PROGRAMACION\ELVA\depth_estimation_project2\.venv\Lib\site-packages\matplotlib\backend_bases.py", line 3509, in new_figure_manager_given_figure
+    return cls.FigureCanvas.new_manager(figure, num)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\PROGRAMACION\ELVA\depth_estimation_project2\.venv\Lib\site-packages\matplotlib\backend_bases.py", line 1785, in new_manager
+    return cls.manager_class.create_with_canvas(cls, figure, num)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "D:\PROGRAMACION\ELVA\depth_estimation_project2\.venv\Lib\site-packages\matplotlib\backends\_backend_tk.py", line 535, in create_with_canvas
+    window = tk.Tk(className="matplotlib")
+  File "C:\Users\MoZ\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 2459, in __init__
+    self.tk = _tkinter.create(screenName, baseName, className, interactive, wantobjects, useTk, sync, use)
+              ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_tkinter.TclError: Can't find a usable init.tcl in the following directories: 
+    C:/Users/MoZ/AppData/Local/Programs/Python/Python313/lib/tcl8.6 C:/Users/MoZ/AppData/Local/Programs/Python/lib/tcl8.6 C:/Users/MoZ/AppData/Local/Programs/lib/tcl8.6 C:/Users/MoZ/AppData/Local/Programs/Python/library C:/Users/MoZ/AppData/Local/Programs/library C:/Users/MoZ/AppData/Local/Programs/tcl8.6.14/library C:/Users/MoZ/AppData/Local/tcl8.6.14/library
+
+
+
+This probably means that Tcl wasn't installed properly.
+
+2025-10-16 12:23:44,073 | INFO | 🎯 All done. Files generated inside the 'Report' folder.

@@ -1,0 +1,7 @@
+
+python-dotenv
+tqdm
+pandas
+numpy
+opencv-python
+matplotlib
